@@ -1,4 +1,4 @@
-# Christian Terörde · Security research
+# 0xWaidwerk · Security research
 
 Personal hall of fame for **0xWaidwerk**, containing publicly credited findings and vendor sources.
 
@@ -10,6 +10,10 @@ Personal hall of fame for **0xWaidwerk**, containing publicly credited findings 
 - **OpenProject** — read-only repository members could push through the Apache Git Smart-HTTP integration; Medium, CVSS 6.5; fixed in 17.9.7. [Advisory and reporter credit](https://github.com/opf/openproject/security/advisories/GHSA-g75c-9rjg-8cvj), [release credit](https://github.com/opf/openproject/releases/tag/v17.9.7).
 
 Sources checked 10 November 2026. Severity and impact follow the vendors' public assessments.
+
+## Bugcrowd badges
+
+[Bounty Bee Level 1 and Submission Shogun Level 1](https://bugcrowd.com/h/0xWaidwerk/achievements) were verified on 15 December 2026. Badges are counted separately from the six vendor credits.
 
 ## Site
 

@@ -6,10 +6,13 @@ a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px;overfl
 a:hover{color:var(--accent)}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
 .wrap{max-width:1200px;margin-inline:auto;padding-inline:2rem}
-.masthead{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:2rem;border-bottom:1px solid var(--line)}
+.masthead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding-block:2rem;border-bottom:1px solid var(--line)}
 .identity{display:flex;align-items:center;gap:1rem;text-decoration:none;font-weight:650;line-height:1.4}
 .brand-logo{display:block;width:6rem;height:6rem;object-fit:contain;image-rendering:pixelated;flex-shrink:0}
-.handle{display:block;color:var(--muted);font-weight:400}
+.badges{padding-top:2.5rem}
+.badges .section-heading{flex-wrap:wrap}
+.badges .facts{border:0;padding:0;margin-bottom:0}
+.badges .facts>div{flex:1 1 17rem}
 .text-link{min-height:56px;display:inline-flex;align-items:center;gap:1rem;white-space:nowrap;flex-shrink:0}
 .intro{padding-block:4rem}
 .eyebrow,.category{font-size:1rem;font-weight:650;color:var(--accent);margin:0 0 1rem}
