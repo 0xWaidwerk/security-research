@@ -20,7 +20,7 @@
       <p class="eyebrow">Independent security research</p>
       <h1 id="page-title">Findings that<br>made it into <em>fixes.</em></h1>
       <p class="lede">A personal hall of fame: publicly credited research, with the advisories and acknowledgments behind it.</p>
-      <div class="intro-bottom"><a class="button" href="#findings">Explore the findings <span aria-hidden="true">↓</span></a><p><strong>06</strong> publicly credited findings</p></div>
+      <div class="intro-bottom"><a class="button" href="#findings">Explore the findings <span aria-hidden="true">↓</span></a><p><strong>11</strong> publicly credited findings</p></div>
     </section>
     <section class="research" id="findings" aria-labelledby="findings-title">
       <div class="wrap">
@@ -95,6 +95,18 @@
             <p class="reference">GHSA-g75c-9rjg-8cvj · Apache Git Smart-HTTP deployments</p>
           </div>
         </article>
+        <article class="finding" aria-labelledby="siyuan-title">
+          <div class="finding-index"><span>07 / SiYuan</span><span class="status">Fixed · Public credit</span></div>
+          <div class="finding-body">
+            <p class="category">Note-taking · Publish mode access control</p>
+            <h3 id="siyuan-title">Five advisories in SiYuan's publish mode and database rollups</h3>
+            <p>Readers of a published SiYuan workspace could read content the owner had restricted: text through the query-embed search index, relation and rollup values through database templates, row values through group names, and individually restricted blocks through several endpoints. A fifth report covered stored cross-site scripting through rollup contents in an imported package.</p>
+            <dl class="facts"><div><dt>Severity</dt><dd>High · CVSS 8.8 (one) · Medium · CVSS 4.3–5.3 (four)</dd></div><div><dt>Fixed in</dt><dd>SiYuan 3.9.2</dd></div><div><dt>Published</dt><dd>25 December 2026</dd></div></dl>
+            <p class="recognition">SiYuan credits the reporter on all five advisories.</p>
+            <div class="source-links"><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-mx46-293j-pfpm">Rollup XSS <span aria-hidden="true">↗</span></a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-9j72-cc7f-5wxw">Query-embed search <span aria-hidden="true">↗</span></a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-8cjf-3xj6-r89c">Database templates <span aria-hidden="true">↗</span></a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-q5p9-f4x3-j7rr">Database groups <span aria-hidden="true">↗</span></a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-89j4-v2gp-27r5">Block-level rules <span aria-hidden="true">↗</span></a></div>
+            <p class="reference">GHSA-mx46-293j-pfpm · GHSA-9j72-cc7f-5wxw · GHSA-8cjf-3xj6-r89c · GHSA-q5p9-f4x3-j7rr · GHSA-89j4-v2gp-27r5</p>
+          </div>
+        </article>
       </div>
     </section>
     <section class="wrap badges" aria-labelledby="badge-title">
@@ -112,6 +124,6 @@
       <nav class="profiles" aria-label="Researcher profiles"><a href="https://bugcrowd.com/h/0xWaidwerk">Bugcrowd <span aria-hidden="true">↗</span></a><a href="https://hackerone.com/0xwaidwerk">HackerOne <span aria-hidden="true">↗</span></a><a href="https://app.intigriti.com/profile/0xwaidwerk">Intigriti <span aria-hidden="true">↗</span></a><a href="https://github.com/0xWaidwerk">GitHub <span aria-hidden="true">↗</span></a></nav>
     </section>
   </main>
-  <footer class="wrap"><span>© 2026 0xWaidwerk</span><span>Advisories checked 10 November 2026 · Badges checked 15 December 2026</span></footer>
+  <footer class="wrap"><span>© 2026 0xWaidwerk</span><span>Advisories checked 10 November 2026, SiYuan 25 December 2026 · Badges checked 15 December 2026</span></footer>
 </body>
 </html>
