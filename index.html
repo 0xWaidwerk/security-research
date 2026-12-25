@@ -20,7 +20,7 @@
       <p class="eyebrow">Independent security research</p>
       <h1 id="page-title">Findings that<br>made it into <em>fixes.</em></h1>
       <p class="lede">A personal hall of fame: publicly credited research, with the advisories and acknowledgments behind it.</p>
-      <div class="intro-bottom"><a class="button" href="#findings">Explore the findings <span aria-hidden="true">↓</span></a><p><strong>11</strong> publicly credited findings</p></div>
+      <div class="intro-bottom"><a class="button" href="#findings">Explore the findings <span aria-hidden="true">↓</span></a><p><strong>12</strong> publicly credited findings</p></div>
     </section>
     <section class="research" id="findings" aria-labelledby="findings-title">
       <div class="wrap">
@@ -107,6 +107,18 @@
             <p class="reference">GHSA-mx46-293j-pfpm · GHSA-9j72-cc7f-5wxw · GHSA-8cjf-3xj6-r89c · GHSA-q5p9-f4x3-j7rr · GHSA-89j4-v2gp-27r5</p>
           </div>
         </article>
+        <article class="finding" aria-labelledby="kicad-mcp-pro-title">
+          <div class="finding-index"><span>08 / kicad-mcp-pro</span><span class="status">Fixed · Public credit</span></div>
+          <div class="finding-body">
+            <p class="category">MCP server · Workspace boundary</p>
+            <h3 id="kicad-mcp-pro-title">Sheet-file links read schematics outside the workspace root</h3>
+            <p>The KiCad MCP server confines its tools to a configured workspace root. The electrical rules check and the schematic exports passed a hierarchical sheet's file link to kicad-cli unchecked, so a project inside the workspace could pull in and disclose a schematic stored outside it.</p>
+            <dl class="facts"><div><dt>Severity</dt><dd>Low · CVSS 3.3</dd></div><div><dt>Fixed in</dt><dd>kicad-mcp-pro 4.39.0</dd></div><div><dt>Published</dt><dd>25 December 2026</dd></div></dl>
+            <p class="recognition">The maintainer credits the reporter on the advisory.</p>
+            <div class="source-links"><a href="https://github.com/oaslananka/kicad-mcp-pro/security/advisories/GHSA-mvh5-2m2x-cpw7">Advisory and reporter credit <span aria-hidden="true">↗</span></a></div>
+            <p class="reference">GHSA-mvh5-2m2x-cpw7 · CWE-22</p>
+          </div>
+        </article>
       </div>
     </section>
     <section class="wrap badges" aria-labelledby="badge-title">
@@ -124,6 +136,6 @@
       <nav class="profiles" aria-label="Researcher profiles"><a href="https://bugcrowd.com/h/0xWaidwerk">Bugcrowd <span aria-hidden="true">↗</span></a><a href="https://hackerone.com/0xwaidwerk">HackerOne <span aria-hidden="true">↗</span></a><a href="https://app.intigriti.com/profile/0xwaidwerk">Intigriti <span aria-hidden="true">↗</span></a><a href="https://github.com/0xWaidwerk">GitHub <span aria-hidden="true">↗</span></a></nav>
     </section>
   </main>
-  <footer class="wrap"><span>© 2026 0xWaidwerk</span><span>Advisories checked 10 November 2026, SiYuan 25 December 2026 · Badges checked 15 December 2026</span></footer>
+  <footer class="wrap"><span>© 2026 0xWaidwerk</span><span>Advisories checked 10 November 2026, SiYuan and kicad-mcp-pro 25 December 2026 · Badges checked 15 December 2026</span></footer>
 </body>
 </html>
