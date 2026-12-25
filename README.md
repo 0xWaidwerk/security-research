@@ -10,12 +10,13 @@ Personal hall of fame for **0xWaidwerk**, containing publicly credited findings 
 - **OpenProject** — read-only repository members could push through the Apache Git Smart-HTTP integration; Medium, CVSS 6.5; fixed in 17.9.7. [Advisory and reporter credit](https://github.com/opf/openproject/security/advisories/GHSA-g75c-9rjg-8cvj), [release credit](https://github.com/opf/openproject/releases/tag/v17.9.7).
 - **SiYuan** — five advisories: publish-mode readers could read restricted text, database values and blocks (four, Medium, CVSS 4.3–5.3), and stored cross-site scripting through database rollups in an imported package (High, CVSS 8.8); fixed in 3.9.2. Advisories with accepted reporter credit: [Rollup XSS](https://github.com/siyuan-note/siyuan/security/advisories/GHSA-mx46-293j-pfpm), [Query-embed search](https://github.com/siyuan-note/siyuan/security/advisories/GHSA-9j72-cc7f-5wxw), [Database templates](https://github.com/siyuan-note/siyuan/security/advisories/GHSA-8cjf-3xj6-r89c), [Database groups](https://github.com/siyuan-note/siyuan/security/advisories/GHSA-q5p9-f4x3-j7rr), [Block-level rules](https://github.com/siyuan-note/siyuan/security/advisories/GHSA-89j4-v2gp-27r5).
 - **kicad-mcp-pro** — `run_erc` and schematic exports followed a sheet-file link outside the configured workspace root and disclosed the outside schematic; Low, CVSS 3.3; fixed in 4.39.0. [Advisory and reporter credit](https://github.com/oaslananka/kicad-mcp-pro/security/advisories/GHSA-mvh5-2m2x-cpw7).
+- **Algernon** — two advisories: the hot-reload endpoint served protected and unpublished script files when a Lua server file published a directory with `servedir` (Medium, CVSS 5.9), and on macOS (APFS) alternative Unicode spellings of a path bypassed permission prefixes (Medium, CVSS 6.5); fixed in 1.19.4. Advisories with reporter credit: [Hot-reload endpoint](https://github.com/xyproto/algernon/security/advisories/GHSA-h5pw-m976-494c), [Unicode path spellings](https://github.com/xyproto/algernon/security/advisories/GHSA-w2gh-5hq7-5x4m).
 
-SiYuan and kicad-mcp-pro checked 25 December 2026, the other sources 10 November 2026. Severity and impact follow the vendors' public assessments.
+SiYuan, kicad-mcp-pro and Algernon checked 25 December 2026, the other sources 10 November 2026. Severity and impact follow the vendors' public assessments.
 
 ## Bugcrowd badges
 
-[Bounty Bee Level 1 and Submission Shogun Level 1](https://bugcrowd.com/h/0xWaidwerk/achievements) were verified on 15 December 2026. Badges are counted separately from the twelve credited findings across eight projects.
+[Bounty Bee Level 1 and Submission Shogun Level 1](https://bugcrowd.com/h/0xWaidwerk/achievements) were verified on 15 December 2026. Badges are counted separately from the fourteen credited findings across nine projects.
 
 ## Site
 

@@ -20,7 +20,7 @@
       <p class="eyebrow">Independent security research</p>
       <h1 id="page-title">Findings that<br>made it into <em>fixes.</em></h1>
       <p class="lede">A personal hall of fame: publicly credited research, with the advisories and acknowledgments behind it.</p>
-      <div class="intro-bottom"><a class="button" href="#findings">Explore the findings <span aria-hidden="true">↓</span></a><p><strong>12</strong> publicly credited findings</p></div>
+      <div class="intro-bottom"><a class="button" href="#findings">Explore the findings <span aria-hidden="true">↓</span></a><p><strong>14</strong> publicly credited findings</p></div>
     </section>
     <section class="research" id="findings" aria-labelledby="findings-title">
       <div class="wrap">
@@ -119,6 +119,18 @@
             <p class="reference">GHSA-mvh5-2m2x-cpw7 · CWE-22</p>
           </div>
         </article>
+        <article class="finding" aria-labelledby="algernon-title">
+          <div class="finding-index"><span>09 / Algernon</span><span class="status">Fixed · Public credit</span></div>
+          <div class="finding-body">
+            <p class="category">Web server · Path permissions</p>
+            <h3 id="algernon-title">Two ways past Algernon's path permissions</h3>
+            <p>When a Lua server file published a directory with servedir, the hot-reload endpoint resolved paths against the wrong root and returned protected or unpublished script files. On macOS, APFS treats several Unicode spellings as the same file name while the permission check did not, so a protected prefix containing such letters could be bypassed. The default prefixes were not affected by the second issue.</p>
+            <dl class="facts"><div><dt>Severity</dt><dd>Medium · CVSS 6.5 and 5.9</dd></div><div><dt>Fixed in</dt><dd>Algernon 1.19.4</dd></div><div><dt>Published</dt><dd>25 December 2026</dd></div></dl>
+            <p class="recognition">The maintainer credits the reporter on both advisories.</p>
+            <div class="source-links"><a href="https://github.com/xyproto/algernon/security/advisories/GHSA-h5pw-m976-494c">Hot-reload endpoint <span aria-hidden="true">↗</span></a><a href="https://github.com/xyproto/algernon/security/advisories/GHSA-w2gh-5hq7-5x4m">Unicode path spellings <span aria-hidden="true">↗</span></a></div>
+            <p class="reference">GHSA-h5pw-m976-494c · GHSA-w2gh-5hq7-5x4m</p>
+          </div>
+        </article>
       </div>
     </section>
     <section class="wrap badges" aria-labelledby="badge-title">
@@ -136,6 +148,6 @@
       <nav class="profiles" aria-label="Researcher profiles"><a href="https://bugcrowd.com/h/0xWaidwerk">Bugcrowd <span aria-hidden="true">↗</span></a><a href="https://hackerone.com/0xwaidwerk">HackerOne <span aria-hidden="true">↗</span></a><a href="https://app.intigriti.com/profile/0xwaidwerk">Intigriti <span aria-hidden="true">↗</span></a><a href="https://github.com/0xWaidwerk">GitHub <span aria-hidden="true">↗</span></a></nav>
     </section>
   </main>
-  <footer class="wrap"><span>© 2026 0xWaidwerk</span><span>Advisories checked 10 November 2026, SiYuan and kicad-mcp-pro 25 December 2026 · Badges checked 15 December 2026</span></footer>
+  <footer class="wrap"><span>© 2026 0xWaidwerk</span><span>Advisories checked 10 November 2026, SiYuan, kicad-mcp-pro and Algernon 25 December 2026 · Badges checked 15 December 2026</span></footer>
 </body>
 </html>
