@@ -29,7 +29,10 @@ h1{font-size:clamp(2.25rem,5.2vw,3.9rem);line-height:1.06;letter-spacing:-.025em
 
 .note .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:2.5rem;align-items:center;padding-top:2.5rem}
 .memes{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem}
-.meme{display:block;width:100%;height:auto;shape-rendering:crispEdges;background:repeating-linear-gradient(#0000 0 2px,#0005 2px 4px),var(--bg);fill:var(--fg)}
+.meme{margin:0;background:repeating-linear-gradient(#0000 0 2px,#0005 2px 4px),var(--bg)}
+.meme svg{display:block;width:100%;height:auto;shape-rendering:crispEdges;fill:var(--fg)}
+.meme figcaption{padding:0 .5rem .7rem;color:#fff;font-size:.8125rem;line-height:1.45;text-align:center}
+.meme code{display:block;color:var(--fg);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.8125rem;white-space:nowrap}
 .meme .s{opacity:.5}.meme .g{fill:#fff}.meme .k{fill:#000}.meme .o{fill:var(--eye,#ff2a1f)}.meme .m{fill:#ff7a00}
 .t800{--fg:#ff4a3d;--bg:#2a0605;--eye:#ffe600}.ice{--fg:#38dcff;--bg:#03202b}.amber{--fg:#ffb21a;--bg:#2b1a00}.acid{--fg:#4dff7c;--bg:#04240f}
 .note p{font-size:1.1875rem;line-height:1.75}
