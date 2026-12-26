@@ -20,7 +20,7 @@
       <p class="eyebrow">Independent security research</p>
       <h1 id="page-title">Findings that<br>made it into <em>fixes.</em></h1>
       <p class="lede">A personal hall of fame: publicly credited research, with the advisories and acknowledgments behind it.</p>
-      <div class="intro-bottom"><a class="button" href="#findings">Explore the findings <span aria-hidden="true">↓</span></a><p><strong>14</strong> publicly credited findings</p></div>
+      <div class="intro-bottom"><a class="button" href="#findings">Explore the findings <span aria-hidden="true">↓</span></a><p><strong>15</strong> publicly credited findings</p></div>
     </section>
     <section class="research" id="findings" aria-labelledby="findings-title">
       <div class="wrap">
@@ -131,6 +131,18 @@
             <p class="reference">GHSA-h5pw-m976-494c · GHSA-w2gh-5hq7-5x4m</p>
           </div>
         </article>
+        <article class="finding" aria-labelledby="nezha-title">
+          <div class="finding-index"><span>10 / Nezha</span><span class="status">Fixed · Public credit</span></div>
+          <div class="finding-body">
+            <p class="category">Server monitoring · Access control</p>
+            <h3 id="nezha-title">Server-limited API tokens could redirect shared notifications</h3>
+            <p>Nezha Dashboard lets an owner limit an API token to selected servers. With the matching write permission, such a token could still change the owner's shared notification channels and DDNS profiles, which could expose data of servers outside its list.</p>
+            <dl class="facts"><div><dt>Severity</dt><dd>Medium · CVSS 4.2</dd></div><div><dt>Fixed in</dt><dd>Nezha Dashboard 2.14.0</dd></div><div><dt>Published</dt><dd>26 December 2026</dd></div></dl>
+            <p class="recognition">The maintainer credits the reporter on the advisory.</p>
+            <div class="source-links"><a href="https://github.com/nezhahq/nezha/security/advisories/GHSA-v6hw-5wg6-67rv">Advisory and reporter credit <span aria-hidden="true">↗</span></a></div>
+            <p class="reference">GHSA-v6hw-5wg6-67rv · CWE-863</p>
+          </div>
+        </article>
       </div>
     </section>
     <section class="wrap badges" aria-labelledby="badge-title">
@@ -148,6 +160,6 @@
       <nav class="profiles" aria-label="Researcher profiles"><a href="https://bugcrowd.com/h/0xWaidwerk">Bugcrowd <span aria-hidden="true">↗</span></a><a href="https://hackerone.com/0xwaidwerk">HackerOne <span aria-hidden="true">↗</span></a><a href="https://app.intigriti.com/profile/0xwaidwerk">Intigriti <span aria-hidden="true">↗</span></a><a href="https://github.com/0xWaidwerk">GitHub <span aria-hidden="true">↗</span></a></nav>
     </section>
   </main>
-  <footer class="wrap"><span>© 2026 0xWaidwerk</span><span>Advisories checked 10 November 2026, SiYuan, kicad-mcp-pro and Algernon 25 December 2026 · Badges checked 15 December 2026</span></footer>
+  <footer class="wrap"><span>© 2026 0xWaidwerk</span><span>Advisories checked 10 November 2026, SiYuan, kicad-mcp-pro and Algernon 25 December 2026, Nezha 26 December 2026 · Badges checked 15 December 2026</span></footer>
 </body>
 </html>
