@@ -71,7 +71,7 @@ dd{font-weight:600}
 .profiles{display:flex;flex-direction:column;margin-top:.75rem}
 .profiles a{padding-block:.55rem;font-weight:600}
 .zx{background:#000;padding-block:2rem}
-.zx .wrap{display:grid;grid-template-columns:1fr 1fr}
+.zx .wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
 .zx img{display:block;width:100%;height:auto;image-rendering:pixelated}
 footer{padding-block:1.5rem 2.5rem;color:var(--muted);font-size:.9375rem;display:flex;flex-direction:column;gap:.35rem}
 .skip{position:absolute;left:1rem;top:-10rem;padding:1rem;background:#fff;z-index:2}
