@@ -6,160 +6,163 @@
   <meta name="description" content="Security research by 0xWaidwerk. Publicly credited findings, vendor advisories and shipped fixes.">
   <meta name="color-scheme" content="light">
   <title>0xWaidwerk · Security research</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261226">
   <link rel="icon" type="image/png" href="0xwaidwerk-logo.png">
 </head>
 <body>
+  <svg class="defs" width="0" height="0" aria-hidden="true"><symbol id="bug" viewBox="0 0 9 11"><path d="M2 0h1v1h-1zM6 0h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1z"/></symbol></svg>
   <a class="skip" href="#findings">Skip to findings</a>
-  <header class="masthead wrap">
-    <a class="identity" href="./" aria-label="0xWaidwerk, home"><img class="brand-logo" src="0xwaidwerk-logo.png" alt="0xWaidwerk logo" width="640" height="640"><span>0xWaidwerk</span></a>
-    <a class="text-link" href="https://github.com/0xWaidwerk">GitHub <span aria-hidden="true">↗</span></a>
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <img class="brand-logo" src="0xwaidwerk-logo.png" alt="0xWaidwerk logo: a bug in the crosshairs" width="640" height="640">
+      <div class="hero-text">
+        <h1>Findings that made it into fixes</h1>
+        <p class="lede">The hall of fame of 0xWaidwerk, independent security researcher. Every bug below is fixed, and the vendor credits the report in public.</p>
+      </div>
+      <div class="tally" role="group" aria-label="15 publicly credited findings by severity"><div class="group high"><div class="bugs"><a href="#espnet" title="ESPnet"><span class="vh">ESPnet, high</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a><a href="#siyuan" title="SiYuan"><span class="vh">SiYuan, high</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a><a href="#whatsapp" title="ClickOnSearch"><span class="vh">ClickOnSearch, high</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a><a href="#opencoop" title="OpenCOOP"><span class="vh">OpenCOOP, high</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a></div><p><strong>4</strong> High</p></div><div class="group medium"><div class="bugs"><a href="#siyuan" title="SiYuan"><span class="vh">SiYuan, medium</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a><a href="#siyuan" title="SiYuan"><span class="vh">SiYuan, medium</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a><a href="#siyuan" title="SiYuan"><span class="vh">SiYuan, medium</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a><a href="#siyuan" title="SiYuan"><span class="vh">SiYuan, medium</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a><a href="#openproject" title="OpenProject"><span class="vh">OpenProject, medium</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a><a href="#algernon" title="Algernon"><span class="vh">Algernon, medium</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a><a href="#algernon" title="Algernon"><span class="vh">Algernon, medium</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a><a href="#nezha" title="Nezha"><span class="vh">Nezha, medium</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a></div><p><strong>8</strong> Medium</p></div><div class="group low"><div class="bugs"><a href="#kicad-mcp-pro" title="kicad-mcp-pro"><span class="vh">kicad-mcp-pro, low</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a></div><p><strong>1</strong> Low</p></div><div class="group none"><div class="bugs"><a href="#putty" title="PuTTY"><span class="vh">PuTTY, no score</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a><a href="#bizfilo" title="BizFilo"><span class="vh">BizFilo, no score</span><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg></a></div><p><strong>2</strong> No vendor score</p></div></div>
+    </div>
   </header>
   <main>
-    <section class="intro wrap" aria-labelledby="page-title">
-      <p class="eyebrow">Independent security research</p>
-      <h1 id="page-title">Findings that<br>made it into <em>fixes.</em></h1>
-      <p class="lede">A personal hall of fame: publicly credited research, with the advisories and acknowledgments behind it.</p>
-      <div class="intro-bottom"><a class="button" href="#findings">Explore the findings <span aria-hidden="true">↓</span></a><p><strong>15</strong> publicly credited findings</p></div>
-    </section>
-    <section class="research" id="findings" aria-labelledby="findings-title">
-      <div class="wrap">
-        <div class="section-heading"><h2 id="findings-title">Selected disclosures</h2><span>2026</span></div>
-        <article class="finding" aria-labelledby="espnet-title">
-          <div class="finding-index"><span>01 / ESPnet</span><span class="status">Fixed · Public credit</span></div>
+    <aside class="note" aria-label="What is missing here"><div class="wrap"><p><strong>This list is not complete.</strong> High-impact findings from private programs and other sources are not shown because of confidentiality terms.</p></div></aside>
+    <section class="wrap research" id="findings" aria-labelledby="high-title">
+      <h2 id="high-title">High severity</h2>
+        <article class="finding high" id="espnet" aria-labelledby="espnet-title">
+          <div class="rating"><p class="severity high"><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><span class="level">High</span><span class="score"><span class="vh">CVSS </span>8.8</span></p></div>
           <div class="finding-body">
-            <p class="category">Machine learning · Unsafe deserialization</p>
+            <p class="project"><strong>ESPnet</strong> <span>Machine learning, unsafe deserialization</span></p>
             <h3 id="espnet-title">Unsafe YAML loading in pretrained vocoder configuration</h3>
             <p>Loading an untrusted ParallelWaveGAN vocoder configuration could execute arbitrary code. The fix replaces the unsafe YAML loader with safe parsing.</p>
-            <dl class="facts"><div><dt>Severity</dt><dd>High · CVSS 8.8</dd></div><div><dt>Fixed in</dt><dd>202609.post2</dd></div><div><dt>Published</dt><dd>11 September 2026</dd></div></dl>
+            <dl class="facts"><div><dt>Fixed in</dt><dd>202609.post2</dd></div><div><dt>Published</dt><dd>11 September 2026</dd></div></dl>
             <p class="recognition">Credited as the reporter. The maintainer also acknowledged that the report prompted a wider repository review and an additional security fix.</p>
-            <div class="source-links"><a href="https://github.com/espnet/espnet/security/advisories/GHSA-rvjf-ppg9-9rwg">Read the advisory <span aria-hidden="true">↗</span></a><a href="https://github.com/espnet/espnet/pull/6662#issuecomment-5641123607">Maintainer acknowledgment <span aria-hidden="true">↗</span></a><a href="https://github.com/espnet/espnet/pull/6662">Fix PR <span aria-hidden="true">↗</span></a></div>
-            <p class="reference">GHSA-rvjf-ppg9-9rwg · CVE request pending as of 12 September 2026 (<a href="https://github.com/espnet/espnet/pull/6662#issuecomment-5641504950">maintainer confirmation</a>).</p>
+            <div class="source-links"><a href="https://github.com/espnet/espnet/security/advisories/GHSA-rvjf-ppg9-9rwg">Read the advisory</a><a href="https://github.com/espnet/espnet/pull/6662#issuecomment-5641123607">Maintainer acknowledgment</a><a href="https://github.com/espnet/espnet/pull/6662">Fix PR</a></div>
+            <p class="reference">GHSA-rvjf-ppg9-9rwg, CVE request pending as of 12 September 2026 (<a href="https://github.com/espnet/espnet/pull/6662#issuecomment-5641504950">maintainer confirmation</a>).</p>
           </div>
         </article>
-        <article class="finding" aria-labelledby="putty-title">
-          <div class="finding-index"><span>02 / PuTTY</span><span class="status">Fixed · Public credit</span></div>
+        <article class="finding high" id="siyuan" aria-labelledby="siyuan-title">
+          <div class="rating"><p class="severity high"><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><span class="level">High</span><span class="score"><span class="vh">CVSS </span>8.8</span></p><p class="severity medium"><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><span class="level">Medium</span><span class="score"><span class="vh">CVSS </span>4.3–5.3</span></p></div>
           <div class="finding-body">
-            <p class="category">SSH tooling · Memory safety</p>
+            <p class="project"><strong>SiYuan</strong> <span>Note-taking, publish mode access control</span></p>
+            <h3 id="siyuan-title">Five advisories in SiYuan's publish mode and database rollups</h3>
+            <p>Readers of a published SiYuan workspace could read content the owner had restricted: text through the query-embed search index, relation and rollup values through database templates, row values through group names, and individually restricted blocks through several endpoints. A fifth report covered stored cross-site scripting through rollup contents in an imported package.</p>
+            <dl class="facts"><div><dt>Fixed in</dt><dd>SiYuan 3.9.2</dd></div><div><dt>Published</dt><dd>25 December 2026</dd></div></dl>
+            <p class="recognition">SiYuan credits the reporter on all five advisories.</p>
+            <div class="source-links"><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-mx46-293j-pfpm">Rollup XSS</a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-9j72-cc7f-5wxw">Query-embed search</a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-8cjf-3xj6-r89c">Database templates</a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-q5p9-f4x3-j7rr">Database groups</a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-89j4-v2gp-27r5">Block-level rules</a></div>
+            <p class="reference">GHSA-mx46-293j-pfpm, GHSA-9j72-cc7f-5wxw, GHSA-8cjf-3xj6-r89c, GHSA-q5p9-f4x3-j7rr, GHSA-89j4-v2gp-27r5</p>
+          </div>
+        </article>
+        <article class="finding high" id="whatsapp" aria-labelledby="whatsapp-title">
+          <div class="rating"><p class="severity high"><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><span class="level">High</span><span class="score"><span class="vh">CVSS </span>8.1</span></p></div>
+          <div class="finding-body">
+            <p class="project"><strong>ClickOnSearch</strong> <span>Messaging tooling, access control</span></p>
+            <h3 id="whatsapp-title">Unauthenticated network access to the WhatsApp MCP server</h3>
+            <p>A reachable client could bypass the SDK's Host-header check and call the MCP server without credentials. The report demonstrated session initialization and tool listing; no WhatsApp account was linked during testing.</p>
+            <dl class="facts"><div><dt>Fixed in</dt><dd>0.2.0 of both servers</dd></div><div><dt>Published</dt><dd>6 October 2026</dd></div></dl>
+            <p class="recognition">The vendor advisory covers the WhatsApp and LinkedIn MCP servers and credits 0xWaidwerk. The report concerned the WhatsApp server; the maintainer found the same flaw in the LinkedIn server and fixed both.</p>
+            <div class="source-links"><a href="https://github.com/ClickOnSearch/ai-apps/blob/main/advisories/2026-10-06-mcp-servers-network-exposure.md">Vendor advisory and reporter credit</a></div>
+          </div>
+        </article>
+        <article class="finding high" id="opencoop" aria-labelledby="opencoop-title">
+          <div class="rating"><p class="severity high"><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><span class="level">High</span></p></div>
+          <div class="finding-body">
+            <p class="project"><strong>OpenCOOP</strong> <span>Developer tooling, access control</span></p>
+            <h3 id="opencoop-title">Unauthenticated MCP host transport allowed project file access</h3>
+            <p>In host mode, a client that could reach the MCP server could read and write files in the configured shared workspace without authentication.</p>
+            <dl class="facts"><div><dt>Fixed in</dt><dd>@opencoop/opencode-plugin 1.15.0</dd></div><div><dt>Published</dt><dd>4 October 2026</dd></div></dl>
+            <p class="recognition">The published GitHub advisory credits 0xWaidwerk as the reporter.</p>
+            <div class="source-links"><a href="https://github.com/Pajand/opencoop/security/advisories/GHSA-8627-5r8q-pp5p">Read the advisory and reporter credit</a></div>
+            <p class="reference">GHSA-8627-5r8q-pp5p, Affected versions &lt; 1.15.0</p>
+          </div>
+        </article>
+    </section>
+    <section class="wrap research" aria-labelledby="more-title">
+      <h2 id="more-title">More credited findings</h2>
+        <article class="finding none" id="putty" aria-labelledby="putty-title">
+          <div class="rating"><p class="severity none"><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><span class="level">No score</span></p></div>
+          <div class="finding-body">
+            <p class="project"><strong>PuTTY</strong> <span>SSH tooling, memory safety</span></p>
             <h3 id="putty-title">Missing Argon2 parameter validation in private-key files</h3>
             <p>A malicious PPK file could cause a buffer overflow in password hashing. PuTTY added validation of the Argon2 parameters read from the key file.</p>
             <dl class="facts"><div><dt>Vendor classification</dt><dd>Security vulnerability</dd></div><div><dt>Fixed in</dt><dd>PuTTY 0.85</dd></div></dl>
             <p class="recognition">The PuTTY maintainers credit the discovery in their public fix record.</p>
             <p class="recognition">The vendor describes a narrow attack scenario requiring an externally supplied private-key file. A crash is the expected impact; controlled code execution is not established.</p>
-            <div class="source-links"><a href="https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/argon2-parameter-checks.html">Vendor advisory &amp; credit <span aria-hidden="true">↗</span></a><a href="https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/">Release fix record <span aria-hidden="true">↗</span></a></div>
+            <div class="source-links"><a href="https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/argon2-parameter-checks.html">Vendor advisory &amp; credit</a><a href="https://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/">Release fix record</a></div>
           </div>
         </article>
-        <article class="finding" aria-labelledby="opencoop-title">
-          <div class="finding-index"><span>03 / OpenCOOP</span><span class="status">Fixed · Public credit</span></div>
+        <article class="finding medium" id="openproject" aria-labelledby="openproject-title">
+          <div class="rating"><p class="severity medium"><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><span class="level">Medium</span><span class="score"><span class="vh">CVSS </span>6.5</span></p></div>
           <div class="finding-body">
-            <p class="category">Developer tooling · Access control</p>
-            <h3 id="opencoop-title">Unauthenticated MCP host transport allowed project file access</h3>
-            <p>In host mode, a client that could reach the MCP server could read and write files in the configured shared workspace without authentication.</p>
-            <dl class="facts"><div><dt>Severity</dt><dd>High</dd></div><div><dt>Fixed in</dt><dd>@opencoop/opencode-plugin 1.15.0</dd></div><div><dt>Published</dt><dd>4 October 2026</dd></div></dl>
-            <p class="recognition">The published GitHub advisory credits 0xWaidwerk as the reporter.</p>
-            <div class="source-links"><a href="https://github.com/Pajand/opencoop/security/advisories/GHSA-8627-5r8q-pp5p">Read the advisory and reporter credit <span aria-hidden="true">↗</span></a></div>
-            <p class="reference">GHSA-8627-5r8q-pp5p · Affected versions &lt; 1.15.0</p>
+            <p class="project"><strong>OpenProject</strong> <span>Project management, access control</span></p>
+            <h3 id="openproject-title">Read-only repository members could push through Git Smart HTTP</h3>
+            <p>On deployments using OpenProject's Apache Git Smart-HTTP integration, a repository member with browse access but no commit access could append a query string to a direct Git receive-pack request and write a new ref.</p>
+            <dl class="facts"><div><dt>Fixed in</dt><dd>OpenProject 17.9.7</dd></div><div><dt>Published</dt><dd>10 November 2026</dd></div></dl>
+            <p class="recognition">OpenProject credits the report in both the advisory and its release notes.</p>
+            <div class="source-links"><a href="https://github.com/opf/openproject/security/advisories/GHSA-g75c-9rjg-8cvj">Advisory and reporter credit</a><a href="https://github.com/opf/openproject/releases/tag/v17.9.7">Release fix and credit</a></div>
+            <p class="reference">GHSA-g75c-9rjg-8cvj, Apache Git Smart-HTTP deployments</p>
           </div>
         </article>
-        <article class="finding" aria-labelledby="bizfilo-title">
-          <div class="finding-index"><span>04 / BizFilo</span><span class="status">Fixed · Public credit</span></div>
+        <article class="finding medium" id="algernon" aria-labelledby="algernon-title">
+          <div class="rating"><p class="severity medium"><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><span class="level">Medium</span><span class="score"><span class="vh">CVSS </span>5.9 and 6.5</span></p></div>
           <div class="finding-body">
-            <p class="category">Shopify tooling · Access control</p>
+            <p class="project"><strong>Algernon</strong> <span>Web server, path permissions</span></p>
+            <h3 id="algernon-title">Two ways past Algernon's path permissions</h3>
+            <p>When a Lua server file published a directory with servedir, the hot-reload endpoint resolved paths against the wrong root and returned protected or unpublished script files. On macOS, APFS treats several Unicode spellings as the same file name while the permission check did not, so a protected prefix containing such letters could be bypassed. The default prefixes were not affected by the second issue.</p>
+            <dl class="facts"><div><dt>Fixed in</dt><dd>Algernon 1.19.4</dd></div><div><dt>Published</dt><dd>25 December 2026</dd></div></dl>
+            <p class="recognition">The maintainer credits the reporter on both advisories.</p>
+            <div class="source-links"><a href="https://github.com/xyproto/algernon/security/advisories/GHSA-h5pw-m976-494c">Hot-reload endpoint</a><a href="https://github.com/xyproto/algernon/security/advisories/GHSA-w2gh-5hq7-5x4m">Unicode path spellings</a></div>
+            <p class="reference">GHSA-h5pw-m976-494c, GHSA-w2gh-5hq7-5x4m</p>
+          </div>
+        </article>
+        <article class="finding medium" id="nezha" aria-labelledby="nezha-title">
+          <div class="rating"><p class="severity medium"><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><span class="level">Medium</span><span class="score"><span class="vh">CVSS </span>4.2</span></p></div>
+          <div class="finding-body">
+            <p class="project"><strong>Nezha</strong> <span>Server monitoring, access control</span></p>
+            <h3 id="nezha-title">Server-limited API tokens could redirect shared notifications</h3>
+            <p>Nezha Dashboard lets an owner limit an API token to selected servers. With the matching write permission, such a token could still change the owner's shared notification channels and DDNS profiles, which could expose data of servers outside its list.</p>
+            <dl class="facts"><div><dt>Fixed in</dt><dd>Nezha Dashboard 2.14.0</dd></div><div><dt>Published</dt><dd>26 December 2026</dd></div></dl>
+            <p class="recognition">The maintainer credits the reporter on the advisory.</p>
+            <div class="source-links"><a href="https://github.com/nezhahq/nezha/security/advisories/GHSA-v6hw-5wg6-67rv">Advisory and reporter credit</a></div>
+            <p class="reference">GHSA-v6hw-5wg6-67rv, CWE-863</p>
+          </div>
+        </article>
+        <article class="finding none" id="bizfilo" aria-labelledby="bizfilo-title">
+          <div class="rating"><p class="severity none"><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><span class="level">No score</span></p></div>
+          <div class="finding-body">
+            <p class="project"><strong>BizFilo</strong> <span>Shopify tooling, access control</span></p>
             <h3 id="bizfilo-title">Shopify MCP server exposed store data to unauthenticated network clients</h3>
             <p>The server listened on all interfaces and accepted MCP tool calls without caller authentication. With an operator's Shopify token configured, a reachable client could invoke tools for customer and order data.</p>
             <dl class="facts"><div><dt>Fixed in</dt><dd>1.1.1</dd></div><div><dt>Published</dt><dd>6 October 2026</dd></div></dl>
             <p class="recognition">The maintainer's public security note credits 0xWaidwerk for the private report. The local reproduction used a dummy Shopify token.</p>
-            <div class="source-links"><a href="https://github.com/buildwithabid/shopify-mcp#security">Vendor fix and reporter credit <span aria-hidden="true">↗</span></a></div>
+            <div class="source-links"><a href="https://github.com/buildwithabid/shopify-mcp#security">Vendor fix and reporter credit</a></div>
           </div>
         </article>
-        <article class="finding" aria-labelledby="whatsapp-title">
-          <div class="finding-index"><span>05 / ClickOnSearch</span><span class="status">Fixed · Public credit</span></div>
+        <article class="finding low" id="kicad-mcp-pro" aria-labelledby="kicad-mcp-pro-title">
+          <div class="rating"><p class="severity low"><svg class="bug" viewBox="0 0 9 11" aria-hidden="true"><use href="#bug"/></svg><span class="level">Low</span><span class="score"><span class="vh">CVSS </span>3.3</span></p></div>
           <div class="finding-body">
-            <p class="category">Messaging tooling · Access control</p>
-            <h3 id="whatsapp-title">Unauthenticated network access to the WhatsApp MCP server</h3>
-            <p>A reachable client could bypass the SDK's Host-header check and call the MCP server without credentials. The report demonstrated session initialization and tool listing; no WhatsApp account was linked during testing.</p>
-            <dl class="facts"><div><dt>Severity</dt><dd>High · CVSS 8.1</dd></div><div><dt>Fixed in</dt><dd>0.2.0 of both servers</dd></div><div><dt>Published</dt><dd>6 October 2026</dd></div></dl>
-            <p class="recognition">The vendor advisory covers the WhatsApp and LinkedIn MCP servers and credits 0xWaidwerk. The report concerned the WhatsApp server; the maintainer found the same flaw in the LinkedIn server and fixed both.</p>
-            <div class="source-links"><a href="https://github.com/ClickOnSearch/ai-apps/blob/main/advisories/2026-10-06-mcp-servers-network-exposure.md">Vendor advisory and reporter credit <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-        <article class="finding" aria-labelledby="openproject-title">
-          <div class="finding-index"><span>06 / OpenProject</span><span class="status">Fixed · Public credit</span></div>
-          <div class="finding-body">
-            <p class="category">Project management · Access control</p>
-            <h3 id="openproject-title">Read-only repository members could push through Git Smart HTTP</h3>
-            <p>On deployments using OpenProject's Apache Git Smart-HTTP integration, a repository member with browse access but no commit access could append a query string to a direct Git receive-pack request and write a new ref.</p>
-            <dl class="facts"><div><dt>Severity</dt><dd>Medium · CVSS 6.5</dd></div><div><dt>Fixed in</dt><dd>OpenProject 17.9.7</dd></div><div><dt>Published</dt><dd>10 November 2026</dd></div></dl>
-            <p class="recognition">OpenProject credits the report in both the advisory and its release notes.</p>
-            <div class="source-links"><a href="https://github.com/opf/openproject/security/advisories/GHSA-g75c-9rjg-8cvj">Advisory and reporter credit <span aria-hidden="true">↗</span></a><a href="https://github.com/opf/openproject/releases/tag/v17.9.7">Release fix and credit <span aria-hidden="true">↗</span></a></div>
-            <p class="reference">GHSA-g75c-9rjg-8cvj · Apache Git Smart-HTTP deployments</p>
-          </div>
-        </article>
-        <article class="finding" aria-labelledby="siyuan-title">
-          <div class="finding-index"><span>07 / SiYuan</span><span class="status">Fixed · Public credit</span></div>
-          <div class="finding-body">
-            <p class="category">Note-taking · Publish mode access control</p>
-            <h3 id="siyuan-title">Five advisories in SiYuan's publish mode and database rollups</h3>
-            <p>Readers of a published SiYuan workspace could read content the owner had restricted: text through the query-embed search index, relation and rollup values through database templates, row values through group names, and individually restricted blocks through several endpoints. A fifth report covered stored cross-site scripting through rollup contents in an imported package.</p>
-            <dl class="facts"><div><dt>Severity</dt><dd>High · CVSS 8.8 (one) · Medium · CVSS 4.3–5.3 (four)</dd></div><div><dt>Fixed in</dt><dd>SiYuan 3.9.2</dd></div><div><dt>Published</dt><dd>25 December 2026</dd></div></dl>
-            <p class="recognition">SiYuan credits the reporter on all five advisories.</p>
-            <div class="source-links"><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-mx46-293j-pfpm">Rollup XSS <span aria-hidden="true">↗</span></a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-9j72-cc7f-5wxw">Query-embed search <span aria-hidden="true">↗</span></a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-8cjf-3xj6-r89c">Database templates <span aria-hidden="true">↗</span></a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-q5p9-f4x3-j7rr">Database groups <span aria-hidden="true">↗</span></a><a href="https://github.com/siyuan-note/siyuan/security/advisories/GHSA-89j4-v2gp-27r5">Block-level rules <span aria-hidden="true">↗</span></a></div>
-            <p class="reference">GHSA-mx46-293j-pfpm · GHSA-9j72-cc7f-5wxw · GHSA-8cjf-3xj6-r89c · GHSA-q5p9-f4x3-j7rr · GHSA-89j4-v2gp-27r5</p>
-          </div>
-        </article>
-        <article class="finding" aria-labelledby="kicad-mcp-pro-title">
-          <div class="finding-index"><span>08 / kicad-mcp-pro</span><span class="status">Fixed · Public credit</span></div>
-          <div class="finding-body">
-            <p class="category">MCP server · Workspace boundary</p>
+            <p class="project"><strong>kicad-mcp-pro</strong> <span>MCP server, workspace boundary</span></p>
             <h3 id="kicad-mcp-pro-title">Sheet-file links read schematics outside the workspace root</h3>
             <p>The KiCad MCP server confines its tools to a configured workspace root. The electrical rules check and the schematic exports passed a hierarchical sheet's file link to kicad-cli unchecked, so a project inside the workspace could pull in and disclose a schematic stored outside it.</p>
-            <dl class="facts"><div><dt>Severity</dt><dd>Low · CVSS 3.3</dd></div><div><dt>Fixed in</dt><dd>kicad-mcp-pro 4.39.0</dd></div><div><dt>Published</dt><dd>25 December 2026</dd></div></dl>
+            <dl class="facts"><div><dt>Fixed in</dt><dd>kicad-mcp-pro 4.39.0</dd></div><div><dt>Published</dt><dd>25 December 2026</dd></div></dl>
             <p class="recognition">The maintainer credits the reporter on the advisory.</p>
-            <div class="source-links"><a href="https://github.com/oaslananka/kicad-mcp-pro/security/advisories/GHSA-mvh5-2m2x-cpw7">Advisory and reporter credit <span aria-hidden="true">↗</span></a></div>
-            <p class="reference">GHSA-mvh5-2m2x-cpw7 · CWE-22</p>
+            <div class="source-links"><a href="https://github.com/oaslananka/kicad-mcp-pro/security/advisories/GHSA-mvh5-2m2x-cpw7">Advisory and reporter credit</a></div>
+            <p class="reference">GHSA-mvh5-2m2x-cpw7, CWE-22</p>
           </div>
         </article>
-        <article class="finding" aria-labelledby="algernon-title">
-          <div class="finding-index"><span>09 / Algernon</span><span class="status">Fixed · Public credit</span></div>
-          <div class="finding-body">
-            <p class="category">Web server · Path permissions</p>
-            <h3 id="algernon-title">Two ways past Algernon's path permissions</h3>
-            <p>When a Lua server file published a directory with servedir, the hot-reload endpoint resolved paths against the wrong root and returned protected or unpublished script files. On macOS, APFS treats several Unicode spellings as the same file name while the permission check did not, so a protected prefix containing such letters could be bypassed. The default prefixes were not affected by the second issue.</p>
-            <dl class="facts"><div><dt>Severity</dt><dd>Medium · CVSS 6.5 and 5.9</dd></div><div><dt>Fixed in</dt><dd>Algernon 1.19.4</dd></div><div><dt>Published</dt><dd>25 December 2026</dd></div></dl>
-            <p class="recognition">The maintainer credits the reporter on both advisories.</p>
-            <div class="source-links"><a href="https://github.com/xyproto/algernon/security/advisories/GHSA-h5pw-m976-494c">Hot-reload endpoint <span aria-hidden="true">↗</span></a><a href="https://github.com/xyproto/algernon/security/advisories/GHSA-w2gh-5hq7-5x4m">Unicode path spellings <span aria-hidden="true">↗</span></a></div>
-            <p class="reference">GHSA-h5pw-m976-494c · GHSA-w2gh-5hq7-5x4m</p>
-          </div>
-        </article>
-        <article class="finding" aria-labelledby="nezha-title">
-          <div class="finding-index"><span>10 / Nezha</span><span class="status">Fixed · Public credit</span></div>
-          <div class="finding-body">
-            <p class="category">Server monitoring · Access control</p>
-            <h3 id="nezha-title">Server-limited API tokens could redirect shared notifications</h3>
-            <p>Nezha Dashboard lets an owner limit an API token to selected servers. With the matching write permission, such a token could still change the owner's shared notification channels and DDNS profiles, which could expose data of servers outside its list.</p>
-            <dl class="facts"><div><dt>Severity</dt><dd>Medium · CVSS 4.2</dd></div><div><dt>Fixed in</dt><dd>Nezha Dashboard 2.14.0</dd></div><div><dt>Published</dt><dd>26 December 2026</dd></div></dl>
-            <p class="recognition">The maintainer credits the reporter on the advisory.</p>
-            <div class="source-links"><a href="https://github.com/nezhahq/nezha/security/advisories/GHSA-v6hw-5wg6-67rv">Advisory and reporter credit <span aria-hidden="true">↗</span></a></div>
-            <p class="reference">GHSA-v6hw-5wg6-67rv · CWE-863</p>
-          </div>
-        </article>
-      </div>
     </section>
-    <section class="wrap badges" aria-labelledby="badge-title">
-      <div class="section-heading">
-        <h2 id="badge-title">Bugcrowd badges</h2>
-        <a href="https://bugcrowd.com/h/0xWaidwerk/achievements">View badges <span aria-hidden="true">↗</span></a>
-      </div>
-      <dl class="facts">
+    <section class="wrap closing" aria-label="Badges and profiles">
+      <div>
+        <h2>Bugcrowd badges</h2>
+        <dl class="facts">
         <div><dt>First engagement with a valid submission</dt><dd>Bounty Bee Level 1</dd></div>
         <div><dt>First valid submission</dt><dd>Submission Shogun Level 1</dd></div>
       </dl>
-    </section>
-    <section class="about wrap" aria-labelledby="about-title">
-      <div><p class="eyebrow">The researcher</p><h2 id="about-title">0xWaidwerk</h2><p>This collection brings together vendor-published findings and credit from coordinated vulnerability disclosure.</p></div>
-      <nav class="profiles" aria-label="Researcher profiles"><a href="https://bugcrowd.com/h/0xWaidwerk">Bugcrowd <span aria-hidden="true">↗</span></a><a href="https://hackerone.com/0xwaidwerk">HackerOne <span aria-hidden="true">↗</span></a><a href="https://app.intigriti.com/profile/0xwaidwerk">Intigriti <span aria-hidden="true">↗</span></a><a href="https://github.com/0xWaidwerk">GitHub <span aria-hidden="true">↗</span></a></nav>
+        <p><a href="https://bugcrowd.com/h/0xWaidwerk/achievements">View badges</a></p>
+      </div>
+      <div>
+        <h2>Profiles</h2>
+        <nav class="profiles" aria-label="Researcher profiles"><a href="https://bugcrowd.com/h/0xWaidwerk">Bugcrowd</a><a href="https://hackerone.com/0xwaidwerk">HackerOne</a><a href="https://app.intigriti.com/profile/0xwaidwerk">Intigriti</a><a href="https://github.com/0xWaidwerk">GitHub</a></nav>
+      </div>
     </section>
   </main>
-  <footer class="wrap"><span>© 2026 0xWaidwerk</span><span>Advisories checked 10 November 2026, SiYuan, kicad-mcp-pro and Algernon 25 December 2026, Nezha and ClickOnSearch 26 December 2026 · Badges checked 15 December 2026</span></footer>
+  <footer class="wrap"><span>© 2026 0xWaidwerk</span><span>Advisories checked 10 November 2026, SiYuan, kicad-mcp-pro and Algernon 25 December 2026, Nezha and ClickOnSearch 26 December 2026. Badges checked 15 December 2026</span></footer>
 </body>
 </html>
