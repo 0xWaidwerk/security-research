@@ -15,12 +15,13 @@ This list is not complete. High-impact findings from private programs and other 
 - **Algernon** — two advisories: the hot-reload endpoint served protected and unpublished script files when a Lua server file published a directory with `servedir` (Medium, CVSS 5.9), and on macOS (APFS) alternative Unicode spellings of a path bypassed permission prefixes (Medium, CVSS 6.5); fixed in 1.19.4. Advisories with reporter credit: [Hot-reload endpoint](https://github.com/xyproto/algernon/security/advisories/GHSA-h5pw-m976-494c), [Unicode path spellings](https://github.com/xyproto/algernon/security/advisories/GHSA-w2gh-5hq7-5x4m).
 - **Nezha** — an API token limited to selected servers could change shared notification channels and DDNS profiles and receive data of servers outside its list; Medium, CVSS 4.2; fixed in 2.14.0. [Advisory and reporter credit](https://github.com/nezhahq/nezha/security/advisories/GHSA-v6hw-5wg6-67rv).
 - **Alerta** — the Telegram webhook created blackouts without a customer, so a customer user could suppress matching alerts of every other customer; Medium, CVSS 5.4; fixed in 9.3.1. [Advisory and reporter credit](https://github.com/alerta/alerta/security/advisories/GHSA-8w97-hj9p-vqhf).
+- **rqlite** — a credential limited to queries could switch off the read-only setting on pooled read connections and change what other users read; Medium, CVSS 4.3; fixed in 10.11.1. [Advisory and reporter credit](https://github.com/rqlite/rqlite/security/advisories/GHSA-hpj9-5rhg-jrhw).
 
-Alerta checked 27 December 2026, Nezha and ClickOnSearch 26 December 2026, SiYuan, kicad-mcp-pro and Algernon 25 December 2026, the other sources 10 November 2026. Severity and impact follow the vendors' public assessments.
+rqlite and Alerta checked 27 December 2026, Nezha and ClickOnSearch 26 December 2026, SiYuan, kicad-mcp-pro and Algernon 25 December 2026, the other sources 10 November 2026. Severity and impact follow the vendors' public assessments.
 
 ## Bugcrowd badges
 
-[Bounty Bee Level 1 and Submission Shogun Level 1](https://bugcrowd.com/h/0xWaidwerk/achievements) were verified on 15 December 2026. Badges are counted separately from the sixteen credited findings across eleven projects.
+[Bounty Bee Level 1 and Submission Shogun Level 1](https://bugcrowd.com/h/0xWaidwerk/achievements) were verified on 15 December 2026. Badges are counted separately from the seventeen credited findings across twelve projects.
 
 ## Site
 
