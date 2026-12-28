@@ -27,7 +27,7 @@ Authorizer checked 28 December 2026, GoDoxy, rqlite, Alerta and the CVE records 
 
 ## Site
 
-Static HTML and CSS with a few lines of inline script for the filter, no build step, tracking, cookies, or third-party assets.
+Static HTML and CSS with a short inline script for filtering and sorting, no build step, tracking, cookies, or third-party assets.
 Serve this directory with any static HTTP server. GitHub Pages can publish the root of `main`.
 
 To add a finding, require a public vendor acknowledgment or published advisory identifying the reporter. Link the evidence, use the vendor's final severity, and check disclosure permission before adding details. Update the displayed count and verification date together.
