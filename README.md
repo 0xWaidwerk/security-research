@@ -20,9 +20,9 @@ This list is not complete. High-impact findings from private programs and other 
 
 GoDoxy, rqlite, Alerta and the CVE records checked 27 December 2026, Nezha and ClickOnSearch 26 December 2026, SiYuan, kicad-mcp-pro and Algernon 25 December 2026, the other sources 10 November 2026. Severity and impact follow the vendors' public assessments.
 
-## Bugcrowd badges
+## Badges
 
-[Bounty Bee Level 1 and Submission Shogun Level 1](https://bugcrowd.com/h/0xWaidwerk/achievements) were verified on 15 December 2026. Badges are counted separately from the eighteen credited findings across thirteen projects.
+[Bounty Bee Level 1 and Submission Shogun Level 1](https://bugcrowd.com/h/0xWaidwerk/achievements) on Bugcrowd were verified on 15 December 2026. [Silver Finder](https://app.intigriti.com/profile/0xwaidwerk) on Intigriti, for five valid submissions, was verified on 28 December 2026. Badges are counted separately from the eighteen credited findings across thirteen projects.
 
 ## Site
 
