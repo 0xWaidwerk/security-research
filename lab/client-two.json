@@ -1,0 +1,16 @@
+{
+ "client_id": "https://0xwaidwerk.github.io/security-research/lab/client-two.json",
+ "client_name": "Security test client-two",
+ "redirect_uris": [
+  "http://127.0.0.1:8766/cb"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "scope": "read:* write:project write:chat offline_access"
+}
