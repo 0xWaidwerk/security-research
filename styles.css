@@ -21,6 +21,10 @@ h1,h2,h3,p,dl,dd{margin:0}
 .brand-logo{width:13rem;height:13rem;image-rendering:pixelated;clip-path:inset(1%);display:block}
 h1{font-size:clamp(2.25rem,5vw,3.6rem);line-height:1.06;letter-spacing:-.025em;font-weight:700}
 h1 em{font-style:normal;color:var(--high)}
+.headline{display:flex;align-items:flex-end;gap:1.75rem}
+.banana{flex:none;width:126px;height:138px;background:url(banana-dance.png) 0 0/800% 100% no-repeat;image-rendering:pixelated}
+@media(prefers-reduced-motion:no-preference){.banana{animation:banana .96s steps(8,jump-none) infinite}}
+@keyframes banana{to{background-position-x:100%}}
 .lede{font-size:1.125rem;max-width:40rem;margin-top:1rem}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;max-width:42rem;margin-top:1.5rem}
 .stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end;background:#fff;border:1px solid #ccc8ba;border-radius:.5rem;padding:.6rem .9rem .7rem}
@@ -117,13 +121,15 @@ footer{padding-block:1.5rem 2.5rem;color:var(--muted);font-size:.9375rem;display
 .skip{position:absolute;left:1rem;top:-10rem;padding:1rem;background:#fff;z-index:2}
 .skip:focus{top:1rem}
 
-@media(max-width:60rem){.note .wrap{grid-template-columns:1fr}}
+@media(max-width:60rem){.note .wrap{grid-template-columns:1fr}.headline{gap:1rem}.banana{width:84px;height:92px}}
 @media(max-width:47rem){
 .home{display:none}
 .index .label small{display:none}
 .wrap{padding-inline:1.25rem}
 .hero-grid{grid-template-columns:1fr;gap:1.5rem;padding-block:1.25rem 2rem}
 .brand-logo{width:8.5rem;height:8.5rem;margin-left:-.1rem}
+.hero-grid{position:relative}
+.banana{position:absolute;top:1.25rem;right:1.25rem;width:126px;height:138px}
 .bar nav{gap:0 1.1rem}
 .stats{grid-template-columns:1fr 1fr}
 .tally{grid-template-columns:1fr 1fr}
