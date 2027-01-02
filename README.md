@@ -33,7 +33,7 @@ OpenDJ and HortusFox checked 1 January 2027, node-glob and PowerGrid 30 December
 
 ## Badges
 
-[Bounty Bee Level 1 and Submission Shogun Level 1](https://bugcrowd.com/h/0xWaidwerk/achievements) on Bugcrowd were verified on 15 December 2026. [Silver Finder](https://app.intigriti.com/profile/0xwaidwerk) on Intigriti, for five valid submissions, was verified on 28 December 2026. Badges are counted separately from the thirty-two credited findings across twenty-one projects.
+[Bounty Bee Level 1 and Submission Shogun Level 1](https://bugcrowd.com/h/0xWaidwerk/achievements) on Bugcrowd were verified on 15 December 2026. [Bug Baron and Silver Finder](https://app.intigriti.com/profile/0xwaidwerk) on Intigriti, for a top 10 place on a program quarterly leaderboard and for five valid submissions, were verified on 2 January 2027. Badges are counted separately from the thirty-five credited findings across twenty-four projects.
 
 ## Site
 
